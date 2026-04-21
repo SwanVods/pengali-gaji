@@ -191,7 +191,7 @@ function App() {
       </main>
 
       <footer className="footer">
-        © 2026 MBGcalc — Kalkulator nominal ke gaji bulanan
+        © 2026 Feirashi — Kalkulator nominal ke gaji bulanan
       </footer>
     </div>
   )
